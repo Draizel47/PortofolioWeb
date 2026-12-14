@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Bintang Jonika Putra Melayu - Lulusan S1 Teknik Informatika ITPLN, Software & Game Developer.">
+  <title>Bintang Jonika Putra Melayu | Portfolio</title>
+
+  <!-- Google Fonts: Oswald (Display Rockstar Style), Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Oswald:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Menghubungkan ke folder css/styles.css -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ================= HEADER & STICKY NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-brand" aria-label="Beranda Bintang Jonika Putra Melayu">
+        <span class="brand-badge">★</span>
+        <span class="brand-text">BINTANG <span>JPM</span></span>
+      </a>
+
+      <!-- Tombol Hamburger Mobile -->
+      <button class="nav-toggle" id="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= KONTEN UTAMA ================= -->
+  <main>
+
+    <!-- 1. HERO / FEATURED SHOWCASE SECTION -->
+    <section id="home" class="hero section">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-kicker">
+            <span class="kicker-dot"></span>
+            <span>INFORMATICS GRADUATE • GAME &amp; SOFTWARE DEVELOPER</span>
+          </div>
+          <h1>BINTANG JONIKA <span class="text-amber">PUTRA MELAYU</span></h1>
+          <p class="hero-subtitle">
+            Lulusan S1 Teknik Informatika Institut Teknologi PLN (IPK 3,67/4,00) dengan fokus pada pengembangan game 2D interaktif, rekayasa perangkat lunak, analisis data, dan navigasi Augmented Reality berbasis SLAM.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">JELAJAHI PROYEK</a>
+            <a href="#contact" class="btn btn-outline">HUBUNGI SAYA</a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/Draizel47" target="_blank" rel="noopener noreferrer">GITHUB // DRAIZEL47</a>
+            <span class="divider">/</span>
+            <a href="https://limitless-forge-studio.itch.io/echoes-of-vengeance-the-shadow-reckoning" target="_blank" rel="noopener noreferrer">ITCH.IO // PUBLISHED GAME</a>
+          </div>
+        </div>
+
+       <!-- Kartu Identitas Visual (Foto Profil) -->
+       <div class="hero-card">
+        <div class="hero-card-visual">
+          <img
+            src="assets/images/foto_profile.jpg"
+            alt="Foto Profil Bintang Jonika Putra Melayu"
+            class="profile-photo"
+            width="300"
+            height="340"
+          >
+          <div class="profile-caption">
+            <span>ITPLN • GPA 3.67 • UNITY &amp; AR</span>
+          </div>
+        </div>
+      </div>
+              <!-- Garis dekoratif sudut -->
+              <path d="M16 40 V16 H40 M280 16 H304 V40 M304 220 V244 H280 M40 244 H16 V220" stroke="#FC9B00" stroke-width="2" fill="none"/>
+              <!-- Lingkaran radar teknis -->
+              <circle cx="160" cy="115" r="58" stroke="#27272A" stroke-width="2" fill="none"/>
+              <circle cx="160" cy="115" r="46" fill="url(#amberGrad)"/>
+              <text x="160" y="124" text-anchor="middle" fill="#0B0B0D" font-family="Oswald, sans-serif" font-size="30" font-weight="700" letter-spacing="1">BINTANG JPM</text>
+              <!-- Bar status bawah -->
+              <rect x="48" y="192" width="224" height="32" rx="4" fill="#1C1C22" stroke="#2E2E38"/>
+              <text x="160" y="213" text-anchor="middle" fill="#E4E4E7" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">ITPLN • GPA 3.67 • UNITY &amp; AR</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">01 // PROFIL SINGKAT</span>
+          <h2>ABOUT ME</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Saya merupakan lulusan <strong>S1 Teknik Informatika dari Institut Teknologi PLN (ITPLN)</strong> yang berfokus pada pengembangan game, perangkat lunak, dan pengolahan data. Saya terbiasa merancang arsitektur sistem yang rapi, melakukan <em>debugging</em> secara terstruktur, dan menerjemahkan konsep teknis menjadi produk yang siap digunakan.
+            </p>
+            <p>
+              Selain pengalaman praktis sebagai <strong>Game Developer &amp; Project Manager di MSIB Batch 6 Celerates</strong> serta magang <strong>IT Support di PT Telkom Witel Jakarta Barat</strong>, saya juga aktif membina kemampuan akademik mahasiswa melalui <strong>Biro Pendidikan &amp; Penelitian HIMAKA ITPLN</strong>. Kombinasi pengalaman teknis dan edukatif ini menjadi bekal utama saya dalam menyampaikan materi pemrograman secara jelas dan aplikatif.
+            </p>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat-box">
+              <span class="stat-value">3,67</span>
+              <span class="stat-title">IPK / 4,00</span>
+              <span class="stat-sub">S1 Teknik Informatika ITPLN</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">99,1%</span>
+              <span class="stat-title">REDUKSI ERROR</span>
+              <span class="stat-sub">Navigasi Indoor AR Berbasis SLAM</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">MTCNA</span>
+              <span class="stat-title">&amp; MOS WORD</span>
+              <span class="stat-sub">Sertifikasi Kompetensi Resmi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">02 // KOMPETENSI</span>
+          <h2>TECHNICAL SKILLS</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-card-top">
+              <span class="skill-index">01</span>
+              <h3>WEB DEVELOPMENT</h3>
+            </div>
+            <p class="skill-desc">Membangun struktur halaman semantik, antarmuka responsif, dan interaksi berbasis DOM.</p>
+            <ul class="tag-list">
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS3</li>
+              <li class="tag">Bootstrap</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">SQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-top">
+              <span class="skill-index">02</span>
+              <h3>GAME &amp; AR ENGINE</h3>
+            </div>
+            <p class="skill-desc">Pengembangan gameplay 2D, manajemen state karakter, dan pelacakan spasial Augmented Reality.</p>
+            <ul class="tag-list">
+              <li class="tag">Unity Engine</li>
+              <li class="tag">C#</li>
+              <li class="tag">AR Foundation</li>
+              <li class="tag">ARCore</li>
+              <li class="tag">SLAM</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-top">
+              <span class="skill-index">03</span>
+              <h3>DATA, ML &amp; NETWORK</h3>
+            </div>
+            <p class="skill-desc">Analisis data eksploratif, pemodelan machine learning dasar, serta administrasi jaringan.</p>
+            <ul class="tag-list">
+              <li class="tag">Python</li>
+              <li class="tag">Pandas &amp; NumPy</li>
+              <li class="tag">Machine Learning</li>
+              <li class="tag">R</li>
+              <li class="tag">Git &amp; GitHub</li>
+              <li class="tag">MikroTik MTCNA</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION (ROCKSTAR NEWSWIRE CARD STYLE) -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">03 // FEATURED TITLES</span>
+          <h2>PROJECTS</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Proyek 1: Echoes of Vengeance -->
+          <article class="project-card">
+            <div class="project-artwork art-game" aria-hidden="true">
+              <svg viewBox="0 0 360 180" width="360" height="180">
+                <rect width="360" height="180" fill="#18181F"/>
+                <polygon points="0,180 110,95 210,180" fill="#23232E"/>
+                <polygon points="140,180 260,75 360,180" fill="#1E1E28"/>
+                <circle cx="290" cy="45" r="22" fill="#FC9B00" opacity="0.85"/>
+                <rect x="24" y="24" width="120" height="24" rx="2" fill="#FC9B00"/>
+                <text x="84" y="40" text-anchor="middle" fill="#0B0B0D" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">PUBLISHED GAME</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="meta-category">2D ACTION / SIDE-SCROLLER</span>
+                <span class="meta-year">2024</span>
+              </div>
+              <h3>ECHOES OF VENGEANCE</h3>
+              <p>
+                Game indie 2D side-scrolling action/hack-and-slash yang dikembangkan bersama tim MSIB Celerates dan dipublikasikan di itch.io. Berperan sebagai Project Manager serta mengimplementasikan pergerakan pemain, parallax scrolling, dan mekanik gameplay.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Unity</li>
+                <li class="tag">C#</li>
+                <li class="tag">Game Design</li>
+              </ul>
+              <div class="project-footer">
+                <a href="https://limitless-forge-studio.itch.io/echoes-of-vengeance-the-shadow-reckoning" target="_blank" rel="noopener noreferrer" class="btn-card-link">
+                  MAIN DI ITCH.IO &rarr;
+                </a>
+                <button type="button" class="btn-detail" data-project="echoes">DETAIL TEKNIS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyek 2: Indoor AR Navigation -->
+          <article class="project-card">
+            <div class="project-artwork art-ar" aria-hidden="true">
+              <svg viewBox="0 0 360 180" width="360" height="180">
+                <rect width="360" height="180" fill="#141821"/>
+                <g stroke="#2563EB" stroke-width="1" opacity="0.45">
+                  <line x1="0" y1="60" x2="360" y2="60"/>
+                  <line x1="0" y1="120" x2="360" y2="120"/>
+                  <line x1="90" y1="0" x2="90" y2="180"/>
+                  <line x1="180" y1="0" x2="180" y2="180"/>
+                  <line x1="270" y1="0" x2="270" y2="180"/>
+                </g>
+                <polyline points="60,140 150,110 210,70 300,50" fill="none" stroke="#FC9B00" stroke-width="3" stroke-dasharray="6 4"/>
+                <circle cx="60" cy="140" r="6" fill="#FC9B00"/>
+                <circle cx="300" cy="50" r="8" fill="#38BDF8"/>
+                <rect x="24" y="24" width="112" height="24" rx="2" fill="#2563EB"/>
+                <text x="80" y="40" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">AR + SLAM RESEARCH</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="meta-category">AUGMENTED REALITY &amp; SLAM</span>
+                <span class="meta-year">2025–2026</span>
+              </div>
+              <h3>INDOOR AR NAVIGATION</h3>
+              <p>
+                Prototipe navigasi dalam ruangan berbasis Android dengan Google Cloud Anchors untuk relokalisasi rute. Pengujian lintasan 21 meter membuktikan penurunan RMSE dari 15,87 meter (Non-SLAM) menjadi 0,15 meter (With SLAM) atau turun 99,1%.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Unity 2022.3</li>
+                <li class="tag">AR Foundation</li>
+                <li class="tag">ARCore</li>
+                <li class="tag">SLAM</li>
+              </ul>
+              <div class="project-footer">
+                <span class="project-status">SKRIPSI S1 ITPLN</span>
+                <button type="button" class="btn-detail" data-project="ar">DETAIL TEKNIS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyek 3: Machine Learning Data Modeling -->
+          <article class="project-card">
+            <div class="project-artwork art-ml" aria-hidden="true">
+              <svg viewBox="0 0 360 180" width="360" height="180">
+                <rect width="360" height="180" fill="#16161C"/>
+                <line x1="70" y1="130" x2="150" y2="75" stroke="#3F3F46" stroke-width="2"/>
+                <line x1="150" y1="75" x2="235" y2="115" stroke="#3F3F46" stroke-width="2"/>
+                <line x1="235" y1="115" x2="300" y2="55" stroke="#FC9B00" stroke-width="2"/>
+                <circle cx="70" cy="130" r="8" fill="#52525B"/>
+                <circle cx="150" cy="75" r="10" fill="#FC9B00"/>
+                <circle cx="235" cy="115" r="8" fill="#52525B"/>
+                <circle cx="300" cy="55" r="11" fill="#FC9B00"/>
+                <rect x="24" y="24" width="124" height="24" rx="2" fill="#27272A" stroke="#3F3F46"/>
+                <text x="86" y="40" text-anchor="middle" fill="#FC9B00" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">PYTHON ML MODEL</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="meta-category">DATA ANALYSIS &amp; ML</span>
+                <span class="meta-year">AKADEMIK</span>
+              </div>
+              <h3>MACHINE LEARNING MODELING</h3>
+              <p>
+                Eksplorasi dan pemodelan data berbasis Python untuk menyelesaikan studi kasus segmentasi, klasifikasi, dan prediksi numerik menggunakan algoritma K-Means Clustering, Decision Tree, dan Linear Regression.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Python</li>
+                <li class="tag">K-Means</li>
+                <li class="tag">Decision Tree</li>
+                <li class="tag">Linear Regression</li>
+              </ul>
+              <div class="project-footer">
+                <span class="project-status">PROYEK AKADEMIK</span>
+                <button type="button" class="btn-detail" data-project="ml">DETAIL TEKNIS</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIENCE SECTION -->
+    <section id="experience" class="experience section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">04 // REKAM JEJAK</span>
+          <h2>EXPERIENCE</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">SEP 2024 – NOV 2024</span>
+              <h3>IT Support Assistant (Magang)</h3>
+              <p class="timeline-org">PT Telkom Witel Jakarta Barat</p>
+              <ul class="timeline-list">
+                <li>Melakukan validasi dan perbaikan data pelanggan pada sistem Valins serta verifikasi data ODP melalui UIM.</li>
+                <li>Menyusun laporan harian aktivitas tim lapangan dan membantu pemeriksaan dashboard K3 untuk dokumentasi operasional.</li>
+                <li>Mengembangkan prototipe otomasi alur kerja sederhana menggunakan UiPath untuk mendukung efisiensi proses tim.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">FEB 2024 – JUL 2024</span>
+              <h3>Game Developer &amp; Game Designer (MSIB Batch 6)</h3>
+              <p class="timeline-org">Celerates — Studi Independen Bersertifikat</p>
+              <ul class="timeline-list">
+                <li>Berperan sebagai Project Manager yang mengoordinasikan pembagian tugas, jadwal pengembangan, dan integrasi fitur tim.</li>
+                <li>Mengimplementasikan sistem pergerakan karakter, parallax scrolling, dan interaksi gameplay berbasis Unity dan C#.</li>
+                <li>Melakukan pengujian rutin, debugging, dan iterasi desain hingga game berhasil dipublikasikan di platform itch.io.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">JAN 2024 – NOV 2024</span>
+              <h3>Anggota Biro Pendidikan &amp; Penelitian</h3>
+              <p class="timeline-org">BPH HIMAKA Institut Teknologi PLN</p>
+              <ul class="timeline-list">
+                <li>Merancang dan menjalankan program kerja peningkatan kualitas akademik serta pengembangan keterampilan teknis mahasiswa.</li>
+                <li>Menginisiasi dan mendampingi partisipasi mahasiswa dalam program pelatihan digital nasional (Digitalent Kominfo).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EDUCATION & CERTIFICATIONS SECTION -->
+    <section id="education" class="education section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">05 // AKADEMIK &amp; SERTIFIKASI</span>
+          <h2>EDUCATION</h2>
+        </div>
+
+        <div class="education-grid">
+          <div class="edu-card">
+            <span class="edu-year">SEP 2021 – FEB 2026</span>
+            <h3>S1 Teknik Informatika</h3>
+            <p class="edu-institution">Institut Teknologi PLN (ITPLN), Jakarta</p>
+            <p class="edu-detail"><strong>IPK:</strong> 3,67 / 4,00</p>
+            <p class="edu-detail">
+              <strong>Skripsi:</strong> Implementasi Algoritma SLAM pada Sistem Navigasi AR Dalam Ruangan.
+            </p>
+          </div>
+
+          <div class="edu-card">
+            <span class="edu-year">2023 – 2025</span>
+            <h3>Sertifikasi Kompetensi</h3>
+            <p class="edu-institution">Sertifikasi Nasional &amp; Internasional</p>
+            <ul class="cert-list">
+              <li>MikroTik Certified Network Associate (MTCNA)</li>
+              <li>Microsoft Office Specialist: Word (Microsoft)</li>
+              <li>Cisco CyberOps Associate &amp; Network Defense</li>
+              <li>DQLab Data Science (Python, R, &amp; Fundamental SQL)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT SECTION -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="section-header">
+            <span class="section-kicker">06 // KONTAK</span>
+            <h2>MARI BERDISKUSI</h2>
+          </div>
+          <p class="contact-intro">
+            Terbuka untuk peluang di bidang pendidikan teknologi, pengembangan perangkat lunak, maupun kolaborasi proyek kreatif.
+          </p>
+
+          <div class="contact-grid">
+            <div class="contact-item">
+              <span class="contact-label">EMAIL</span>
+              <div class="contact-value-row">
+                <a href="mailto:bintangjpm@gmail.com" id="email-text">bintangjpm@gmail.com</a>
+                <button type="button" class="btn-copy" id="copy-email-btn">SALIN EMAIL</button>
+              </div>
+              <span class="copy-feedback" id="copy-feedback" aria-live="polite"></span>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">TELEPON / WHATSAPP</span>
+              <a href="https://wa.me/6287735544029" target="_blank" rel="noopener noreferrer">+62 877-3554-4029</a>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">DOMISILI</span>
+              <span>Jakarta Utara, DKI Jakarta</span>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">TAUTAN PUBLIK</span>
+              <div class="contact-links-inline">
+                <a href="https://github.com/Draizel47" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <span>•</span>
+                <a href="https://limitless-forge-studio.itch.io/echoes-of-vengeance-the-shadow-reckoning" target="_blank" rel="noopener noreferrer">itch.io</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= MODAL DETAIL PROYEK ================= -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modal-title">DETAIL PROYEK</h3>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Tutup modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 BINTANG JONIKA PUTRA MELAYU. BUILT WITH HTML, CSS &amp; VANILLA JS.</p>
+      <a href="#home" class="back-to-top">KEMBALI KE ATAS &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Menghubungkan ke folder js/script.js -->
+  <script src="js/script.js"></script>
+</body>
+</html>
